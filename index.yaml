@@ -255,6 +255,20 @@ entries:
     version: 0.1.0
   orthos2:
   - apiVersion: v2
+    appVersion: "2.0"
+    created: "2026-12-04T11:17:55.811597093Z"
+    description: A Helm chart for Kubernetes
+    digest: 002b2231e98018edae796574e880569c97c94e84df0bb537d5501c190e1d11fa
+    maintainers:
+    - email: matrixfueller@gmail.com
+      name: SchoolGuy
+      url: https://github.com/SchoolGuy
+    name: orthos2
+    type: application
+    urls:
+    - https://github.com/cobbler/charts/releases/download/orthos2-0.5.0/orthos2-0.5.0.tgz
+    version: 0.5.0
+  - apiVersion: v2
     appVersion: "1.23"
     created: "2026-11-02T11:50:24.735073053Z"
     description: A Helm chart for Kubernetes
@@ -324,4 +338,4 @@ entries:
     urls:
     - https://github.com/cobbler/charts/releases/download/orthos2-0.1.0/orthos2-0.1.0.tgz
     version: 0.1.0
-generated: "2026-11-26T16:08:12.815998697Z"
+generated: "2026-12-04T11:17:55.811628731Z"
