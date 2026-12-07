@@ -66,6 +66,26 @@ entries:
     version: 0.1.0
   cobbler-web:
   - apiVersion: v2
+    appVersion: v2.0.0
+    created: "2026-12-07T12:15:56.49825694Z"
+    description: A Helm Chart to host the Cobbler Web UI.
+    digest: 4a1d01a02e0fe15167a86fe552aa1530b07008b10d12bddd7c50e9982582a45c
+    home: https://github.com/cobbler/charts
+    icon: https://avatars.githubusercontent.com/u/1179083?s=200&v=4
+    keywords:
+    - Cobbler
+    maintainers:
+    - email: matrixfueller@gmail.com
+      name: SchoolGuy
+      url: https://github.com/SchoolGuy
+    name: cobbler-web
+    sources:
+    - https://github.com/cobbler/charts
+    type: application
+    urls:
+    - https://github.com/cobbler/charts/releases/download/cobbler-web-0.4.0/cobbler-web-0.4.0.tgz
+    version: 0.4.0
+  - apiVersion: v2
     appVersion: v1.3.0
     created: "2026-11-26T16:08:12.815950236Z"
     description: A Helm Chart to host the Cobbler Web UI.
@@ -338,4 +358,4 @@ entries:
     urls:
     - https://github.com/cobbler/charts/releases/download/orthos2-0.1.0/orthos2-0.1.0.tgz
     version: 0.1.0
-generated: "2026-12-04T11:17:55.811628731Z"
+generated: "2026-12-07T12:15:56.498308637Z"
