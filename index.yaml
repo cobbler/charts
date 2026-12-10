@@ -2,6 +2,28 @@ apiVersion: v1
 entries:
   cobbler-http-sd:
   - apiVersion: v2
+    appVersion: "2.0"
+    created: "2026-12-10T12:45:12.567194563Z"
+    description: A Helm chart for the Cobbler Prometheus HTTP service discovery adapter.
+    digest: 5995ab2a1ef39f1a66c79c1cfb95ecfd199a07a54d9ba4de1615ab2689efdac6
+    home: https://github.com/cobbler/charts
+    keywords:
+    - Cobbler
+    - Prometheus
+    - Orthos2
+    maintainers:
+    - email: matrixfueller@gmail.com
+      name: SchoolGuy
+      url: https://github.com/SchoolGuy
+    name: cobbler-http-sd
+    sources:
+    - https://github.com/cobbler/charts
+    - https://github.com/openSUSE/orthos2
+    type: application
+    urls:
+    - https://github.com/cobbler/charts/releases/download/cobbler-http-sd-0.2.0/cobbler-http-sd-0.2.0.tgz
+    version: 0.2.0
+  - apiVersion: v2
     appVersion: "1.22"
     created: "2026-10-03T08:32:42.339111444Z"
     description: A Helm chart for the Cobbler Prometheus HTTP service discovery adapter.
@@ -358,4 +380,4 @@ entries:
     urls:
     - https://github.com/cobbler/charts/releases/download/orthos2-0.1.0/orthos2-0.1.0.tgz
     version: 0.1.0
-generated: "2026-12-07T12:15:56.498308637Z"
+generated: "2026-12-10T12:45:12.567222255Z"
