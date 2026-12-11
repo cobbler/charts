@@ -2,6 +2,28 @@ apiVersion: v1
 entries:
   cobbler-http-sd:
   - apiVersion: v2
+    appVersion: "2.2"
+    created: "2026-12-11T20:38:08.579874435Z"
+    description: A Helm chart for the Cobbler Prometheus HTTP service discovery adapter.
+    digest: 2fd8949c73f89c886301dca43888746f2659c2e1e9f471c49bb64094f78ecdd1
+    home: https://github.com/cobbler/charts
+    keywords:
+    - Cobbler
+    - Prometheus
+    - Orthos2
+    maintainers:
+    - email: matrixfueller@gmail.com
+      name: SchoolGuy
+      url: https://github.com/SchoolGuy
+    name: cobbler-http-sd
+    sources:
+    - https://github.com/cobbler/charts
+    - https://github.com/openSUSE/orthos2
+    type: application
+    urls:
+    - https://github.com/cobbler/charts/releases/download/cobbler-http-sd-0.3.0/cobbler-http-sd-0.3.0.tgz
+    version: 0.3.0
+  - apiVersion: v2
     appVersion: "2.0"
     created: "2026-12-10T12:45:12.567194563Z"
     description: A Helm chart for the Cobbler Prometheus HTTP service discovery adapter.
@@ -297,6 +319,20 @@ entries:
     version: 0.1.0
   orthos2:
   - apiVersion: v2
+    appVersion: "2.2"
+    created: "2026-12-11T20:38:08.941558957Z"
+    description: A Helm chart for Kubernetes
+    digest: 7fb1bdfb553b24fabc8b4c40f1c81f6028816c8dbc746a79548e58d5769c9aa7
+    maintainers:
+    - email: matrixfueller@gmail.com
+      name: SchoolGuy
+      url: https://github.com/SchoolGuy
+    name: orthos2
+    type: application
+    urls:
+    - https://github.com/cobbler/charts/releases/download/orthos2-0.6.0/orthos2-0.6.0.tgz
+    version: 0.6.0
+  - apiVersion: v2
     appVersion: "2.0"
     created: "2026-12-04T11:17:55.811597093Z"
     description: A Helm chart for Kubernetes
@@ -380,4 +416,4 @@ entries:
     urls:
     - https://github.com/cobbler/charts/releases/download/orthos2-0.1.0/orthos2-0.1.0.tgz
     version: 0.1.0
-generated: "2026-12-10T12:45:12.567222255Z"
+generated: "2026-12-11T20:38:08.94161968Z"
