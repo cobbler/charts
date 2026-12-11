@@ -2,9 +2,9 @@ apiVersion: v2
 name: cobbler-http-sd
 description: A Helm chart for the Cobbler Prometheus HTTP service discovery adapter.
 type: application
-version: 0.2.0
+version: 0.3.0
 # Tracks the orthos2 app version the cobbler-http-sd image is built/tagged alongside.
-appVersion: "2.0"
+appVersion: "2.2"
 maintainers:
   - name: SchoolGuy
     email: matrixfueller@gmail.com
